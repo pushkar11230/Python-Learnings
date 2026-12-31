@@ -1,0 +1,6 @@
+order_id,customer_name,order_status,order_date,city,price,quantity
+1,Alice,Delivered,2023-01-01,New York,100.0,1
+2,Bob,Pending,2023-01-02,Los Angeles,200.0,2
+3,Charlie,Delivered,2023-01-03,Chicago,150.0,1
+4,David,Cancelled,2023-01-04,Houston,300.0,3
+5,Eva,Delivered,2023-01-05,Phoenix,250.0,2
